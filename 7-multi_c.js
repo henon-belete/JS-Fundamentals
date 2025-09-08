@@ -5,9 +5,11 @@ if (isNaN(count)) {
     console.log("Missing number of occurrences");
 } else {
     let output = "";
-    for (let i = 0; i < count; i++) {
+    let times = count > 0 ? count : -count;  // handle negative numbers
+    for (let i = 0; i < times; i++) {
         output += "C is fun\n";
     }
     console.log(output.trim());
 }
+
 
